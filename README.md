@@ -2,6 +2,8 @@
 
 # MCP Charts
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dri-water-mcpcharts-40bda0ef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dri-water-mcpcharts-40bda0ef)
+
 **The MCP for MCPs.** [MCP Charts](https://mcpcharts.com) is a hosted, read-only
 MCP server. Your agent can use it to find the right MCP servers, agent skills,
 plugins, agents, prompts and rules for a task.
